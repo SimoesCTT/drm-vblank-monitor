@@ -3,7 +3,7 @@ Version:        0.1.0
 Release:        1%{?dist}
 Summary:        DRM vblank monitoring tool
 
-License:        MIT
+License:        LicenseRef-DRM-VBlank-Monitor-Source-Available-1.0
 URL:            https://github.com/SimoesCTT/drm-vblank-monitor
 Source0:        %{url}/archive/v%{version}/drm-vblank-monitor-%{version}.tar.gz
 
@@ -13,6 +13,11 @@ BuildRequires:  libdrm-devel
 
 %description
 DRM vblank monitoring tool for Linux systems.
+
+
+Source-available licence: Linux distributions must obtain the author's
+prior written permission to package or redistribute this software.
+This package is published by the author; see LICENSING.md.
 
 %prep
 %autosetup -n drm-vblank-monitor-%{version} -p1
@@ -37,7 +42,7 @@ install -m 0755 target/release/drm-vblank-monitor %{buildroot}%{_bindir}/drm-vbl
 %files
 %{_bindir}/drm-vblank-monitor
 %license LICENSE
-%doc README.md
+%doc README.md LICENSING.md
 
 %changelog
 * Wed Nov 18 2026 Americo Simoes <amexsimoes@gmail.com> - 0.1.0-1

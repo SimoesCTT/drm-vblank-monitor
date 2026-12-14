@@ -37,5 +37,7 @@ Frame    | Seq          | Timestamp (s)    | Delta (ms)
 2        | 47621        | 0.002141         | 0.02        
 ...
 20       | 47621        | 0.002141         | 0.02        
-License
-GPL-3.0-or-later
+## License
+
+DRM VBlank Monitor is distributed under the DRM VBlank Monitor Source-Available Licence 1.0 (`LicenseRef-DRM-VBlank-Monitor-Source-Available-1.0`). Individuals may use it freely, including on Linux; Linux distributions must obtain the author's prior written permission to package or redistribute it. See `LICENSE` and `LICENSING.md`.
+
