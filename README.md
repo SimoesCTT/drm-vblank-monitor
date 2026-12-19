@@ -1,5 +1,11 @@
 # drm-vblank-monitor
 
+
+<!-- payhip-funnel -->
+> **▶ Get Linux DRM ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/1YT3t?utm_source=github&utm_medium=readme&utm_campaign=drm-vblank-monitor) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 A high-performance, zero-overhead diagnostic tool written in Rust that utilizes direct Direct Rendering Manager (DRM) ioctls (`DRM_IOCTL_WAIT_VBLANK`) to monitor vertical blanking intervals, frame jitter, and page-flip timings on Linux.
 
 Designed as a lightweight systems utility for developers tuning display pipelines, debugging Wayland/Xwayland latency, or analyzing graphics performance without heavy UI frameworks or external runtime dependencies.
